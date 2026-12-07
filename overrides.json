@@ -1,4 +1,9 @@
 {
   "_hilfe": "Manuelle Korrekturen, falls die Automatik etwas nicht erkennt. Schlüssel = Spiel-ID aus schedule.json. Beispiele siehe README.",
-  "matches": {}
+  "matches": {
+    "13": {
+      "score": "7:4",
+      "note": "Resultat manuell nachgetragen"
+    }
+  }
 }
