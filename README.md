@@ -23,15 +23,13 @@ Manuell neu erzeugen: *Actions → Kalender aktualisieren → Run workflow*.
 
 - **Spielplan:** `schedule.json`, abgetippt aus dem offiziellen IFF-Spielplan
   (Zeiten = Lokalzeit Tampere, UTC+2).
-- **Resultate und Paarungen:** automatisch aus dem deutschen Wikipedia-Artikel
-  «Unihockey-Weltmeisterschaft 2026», über die öffentliche Wikipedia-API.
-- **Selbst berechnet:** Gruppentabellen (2 Punkte Sieg, 1 Unentschieden, bei
-  Punktgleichheit zuerst Direktbegegnung, dann Tordifferenz und Tore). Daraus
-  ergeben sich die Playoff- und Platzierungsspiele. Sieger und Verlierer werden
-  über die Runden weitergereicht.
-- **Feste Zeitfenster laut Spielplan:** Schweiz → QF3, Finnland → QF1 und SF1,
-  Schweden → QF2, Tschechien → QF4, jeweils falls direkt qualifiziert.
-- Wikipedia hat Vorrang vor der eigenen Berechnung, `overrides.json` hat Vorrang vor allem.
+- **Alles andere von Wikipedia:** Das Skript liest den Quelltext des deutschen
+  Artikels «Unihockey-Weltmeisterschaft 2026» (Vorlagen `{{Unihockeyspiel}}`)
+  über die öffentliche Wikipedia-API. Teams, Resultate und Paarungen der
+  Finalrunde werden 1:1 übernommen. Solange ein Gegner offen ist, steht der
+  Platzhalter von Wikipedia im Kalender (z. B. «Sieger 3. Gruppe B/2. Gruppe C»).
+  Es wird nichts selbst berechnet.
+- `overrides.json` hat Vorrang vor Wikipedia.
 
 ## Korrigieren, falls die Automatik etwas nicht erkennt
 
@@ -53,10 +51,6 @@ Die Zahl ist die Spiel-ID aus `schedule.json`. Wichtige IDs: 25–30 Playoffs un
 13–16 (9.12.), 34/36/39/40 Viertelfinals QF3/QF1/QF4/QF2, 43/44 Halbfinals,
 47 Bronze, 48 Final. Teamnamen auf Deutsch schreiben, genau so wie in `update.py`
 (z. B. «Dänemark», «Tschechien»).
-
-Bei Spielen mit Penaltyschiessen, die Wikipedia mit gleichem Resultat einträgt,
-erkennt das Skript keinen Sieger. Dann die nächste Runde in `overrides.json`
-von Hand eintragen.
 
 ## Lokal testen (optional)
 
