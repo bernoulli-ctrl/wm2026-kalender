@@ -7,8 +7,8 @@ Teamnamen, sobald sie feststehen.
 
 ## Abo-Adresse
 
-- Seite zum Abonnieren: https://bernoulli-ctrl.github.io/wm2026-kalender/
-- Direkte Kalender-Adresse: https://bernoulli-ctrl.github.io/wm2026-kalender/wm.ics
+- Seite zum Abonnieren: https://mgemperle-ctrl.github.io/wm2026-kalender/
+- Direkte Kalender-Adresse: https://mgemperle-ctrl.github.io/wm2026-kalender/wm.ics
 
 Auf dem iPhone die Seite in Safari öffnen und auf **«Kalender auf dem iPhone
 abonnieren»** tippen. Oder von Hand: *Einstellungen → Apps → Kalender →
