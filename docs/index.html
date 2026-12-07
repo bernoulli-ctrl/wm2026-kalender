@@ -8,7 +8,7 @@
   body{font-family:-apple-system,system-ui,sans-serif;max-width:32rem;margin:3rem auto;padding:0 1.2rem;line-height:1.5;color:#1d2b2b;background:#eef6f4}
   a.btn{display:block;text-align:center;background:#4a8f8a;color:#fff;padding:1rem;border-radius:.8rem;text-decoration:none;font-weight:600;margin:1rem 0}
   a.btn.android{background:#2f6f5e}
-  small{display:block;color:#4b5f5f;margin-top:-.4rem}
+  .quelle{color:#4b5f5f;font-size:.9rem}
   code{word-break:break-all;background:#fff;padding:.2rem .4rem;border-radius:.3rem}
 </style>
 </head>
@@ -19,9 +19,8 @@
 <a class="btn" id="ios" href="wm.ics">Kalender für iOS abonnieren</a>
 
 <a class="btn android" id="android" href="#">Kalender für Android abonnieren</a>
-<small>Fügt den Kalender deinem Google-Konto hinzu; er erscheint danach auch im Samsung Kalender.
-Google aktualisiert Abos nur alle paar Stunden. Schneller: App <b>ICSx⁵</b> installieren und
-<a id="ics5" href="#">diesen Link</a> antippen.</small>
+
+<p class="quelle">Datenquelle: <a href="https://de.wikipedia.org/wiki/Unihockey-Weltmeisterschaft_2026">Wikipedia</a></p>
 
 <p>Abo-Adresse zum Kopieren:<br><code id="url"></code></p>
 <script>
@@ -29,7 +28,6 @@ Google aktualisiert Abos nur alle paar Stunden. Schneller: App <b>ICSx⁵</b> in
   var webcal = "webcal://" + u.host + u.pathname;
   document.getElementById("url").textContent = u.href;
   document.getElementById("ios").href = webcal;
-  document.getElementById("ics5").href = webcal;
   document.getElementById("android").href =
     "https://calendar.google.com/calendar/render?cid=" + encodeURIComponent(webcal);
 </script>
