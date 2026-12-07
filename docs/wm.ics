@@ -9,75 +9,75 @@ REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
 BEGIN:VEVENT
 UID:wfc2026-01@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261205T090000Z
 DTEND:20261205T110000Z
 SUMMARY:🏑 Estland – Singapur (Gruppe C)  9:6
 LOCATION:Kauppi Sports Center\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 11:00 (CH 10:00)\nTV: SRF info ab 17:50 Uhr\
- nAutomatisch aktualisiert. Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 11:00 (CH 10:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-02@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261205T100000Z
 DTEND:20261205T120000Z
 SUMMARY:🏑 Thailand – Slowenien (Gruppe C)  1:4
 LOCATION:Hakametsä-Eishalle\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 12:00 (CH 11:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 12:00 (CH 11:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-03@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261205T120000Z
 DTEND:20261205T140000Z
 SUMMARY:🏑 Dänemark – Japan (Gruppe D)  7:1
 LOCATION:Kauppi Sports Center\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 14:00 (CH 13:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 14:00 (CH 13:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-04@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261205T130000Z
 DTEND:20261205T150000Z
 SUMMARY:🏑 Slowakei – Schweden (Gruppe B)  2:13
 LOCATION:Hakametsä-Eishalle\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 15:00 (CH 14:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 15:00 (CH 14:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-05@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261205T150000Z
 DTEND:20261205T170000Z
 SUMMARY:🏑 Norwegen – Lettland (Gruppe A)  1:6
 LOCATION:Kauppi Sports Center\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 17:00 (CH 16:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 17:00 (CH 16:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-06@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261205T170000Z
 DTEND:20261205T190000Z
 SUMMARY:🇨🇭 Finnland – Schweiz (Gruppe A)  7:2
 LOCATION:Hakametsä-Eishalle\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 19:00 (CH 18:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 19:00 (CH 18:00)\nTV: SRF info ab 17:50 Uhr\
+ nDatenquelle: Wikipedia. Änderungen vorbehalten.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Finnland – Schweiz (Gruppe A)  7:2
@@ -86,51 +86,51 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-07@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261206T090000Z
 DTEND:20261206T110000Z
 SUMMARY:🏑 Deutschland – Tschechien (Gruppe B)  0:16
 LOCATION:Hakametsä-Eishalle\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 11:00 (CH 10:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 11:00 (CH 10:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-08@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261206T100000Z
 DTEND:20261206T120000Z
 SUMMARY:🏑 Thailand – Estland (Gruppe C)  4:12
 LOCATION:Kauppi Sports Center\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 12:00 (CH 11:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 12:00 (CH 11:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-09@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261206T120000Z
 DTEND:20261206T140000Z
 SUMMARY:🏑 Finnland – Norwegen (Gruppe A)  5:0
 LOCATION:Hakametsä-Eishalle\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 14:00 (CH 13:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 14:00 (CH 13:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-10@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261206T130000Z
 DTEND:20261206T150000Z
 SUMMARY:🇨🇭 Schweiz – Lettland (Gruppe A)  4:4
 LOCATION:Kauppi Sports Center\, Tampere (FIN)
 DESCRIPTION:Lokalzeit Tampere 15:00 (CH 14:00)\nTV: SRF zwei ab 13:45 Uhr\
- nAutomatisch aktualisiert. Änderungen vorbehalten.
+ nDatenquelle: Wikipedia. Änderungen vorbehalten.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Schweiz – Lettland (Gruppe A)  4:4
@@ -139,87 +139,87 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-11@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261206T150000Z
 DTEND:20261206T170000Z
 SUMMARY:🏑 Philippinen – Kanada (Gruppe D)  3:5
 LOCATION:Hakametsä-Eishalle\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 17:00 (CH 16:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 17:00 (CH 16:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-12@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261206T160000Z
 DTEND:20261206T180000Z
 SUMMARY:🏑 Slowenien – Singapur (Gruppe C)  9:6
 LOCATION:Kauppi Sports Center\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 18:00 (CH 17:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 18:00 (CH 17:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-13@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261207T070000Z
 DTEND:20261207T090000Z
 SUMMARY:🏑 Dänemark – Philippinen (Gruppe D)  7:4
 LOCATION:Kauppi Sports Center\, Tampere (FIN)
 DESCRIPTION:Lokalzeit Tampere 09:00 (CH 08:00)\nResultat manuell nachgetra
- gen\nAutomatisch aktualisiert. Änderungen vorbehalten.
+ gen\nDatenquelle: Wikipedia. Änderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-14@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261207T080000Z
 DTEND:20261207T100000Z
 SUMMARY:🏑 Slowenien – Estland (Gruppe C)  4:3
 LOCATION:Hakametsä-Eishalle\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 10:00 (CH 09:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 10:00 (CH 09:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-15@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261207T100000Z
 DTEND:20261207T120000Z
 SUMMARY:🏑 Japan – Kanada (Gruppe D)  4:4
 LOCATION:Kauppi Sports Center\, Tampere (FIN)
 DESCRIPTION:Lokalzeit Tampere 12:00 (CH 11:00)\nResultat manuell nachgetra
- gen (IFF)\nAutomatisch aktualisiert. Änderungen vorbehalten.
+ gen (IFF)\nDatenquelle: Wikipedia. Änderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-16@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261207T110000Z
 DTEND:20261207T130000Z
 SUMMARY:🏑 Slowakei – Deutschland (Gruppe B)  6:4
 LOCATION:Hakametsä-Eishalle\, Tampere (FIN)
 DESCRIPTION:Lokalzeit Tampere 13:00 (CH 12:00)\nResultat manuell nachgetra
- gen (IFF)\nAutomatisch aktualisiert. Änderungen vorbehalten.
+ gen (IFF)\nDatenquelle: Wikipedia. Änderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-17@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261207T150000Z
 DTEND:20261207T170000Z
 SUMMARY:🇨🇭 Schweiz – Norwegen (Gruppe A)
 LOCATION:Hakametsä-Eishalle\, Tampere (FIN)
 DESCRIPTION:Lokalzeit Tampere 17:00 (CH 16:00)\nTV: SRF zwei ab 15:45 Uhr\
- nAutomatisch aktualisiert. Änderungen vorbehalten.
+ nDatenquelle: Wikipedia. Änderungen vorbehalten.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Schweiz – Norwegen (Gruppe A)
@@ -228,395 +228,407 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-18@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261207T180000Z
 DTEND:20261207T200000Z
 SUMMARY:🏑 Schweden – Tschechien (Gruppe B)
 LOCATION:Hakametsä-Eishalle\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 20:00 (CH 19:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 20:00 (CH 19:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-19@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261208T073000Z
 DTEND:20261208T093000Z
 SUMMARY:🏑 Kanada – Dänemark (Gruppe D)
 LOCATION:Kauppi Sports Center\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 09:30 (CH 08:30)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 09:30 (CH 08:30)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-20@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261208T080000Z
 DTEND:20261208T100000Z
 SUMMARY:🏑 Japan – Philippinen (Gruppe D)
 LOCATION:Hakametsä-Eishalle\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 10:00 (CH 09:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 10:00 (CH 09:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-21@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261208T103000Z
 DTEND:20261208T123000Z
 SUMMARY:🏑 Singapur – Thailand (Gruppe C)
 LOCATION:Kauppi Sports Center\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 12:30 (CH 11:30)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 12:30 (CH 11:30)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-22@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261208T140000Z
 DTEND:20261208T160000Z
 SUMMARY:🏑 Tschechien – Slowakei (Gruppe B)
 LOCATION:Hakametsä-Eishalle\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 16:00 (CH 15:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 16:00 (CH 15:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-23@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261208T160000Z
 DTEND:20261208T180000Z
 SUMMARY:🏑 Schweden – Deutschland (Gruppe B)
 LOCATION:Kauppi Sports Center\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 18:00 (CH 17:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 18:00 (CH 17:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-24@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261208T170000Z
 DTEND:20261208T190000Z
 SUMMARY:🏑 Lettland – Finnland (Gruppe A)
 LOCATION:Hakametsä-Eishalle\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 19:00 (CH 18:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 19:00 (CH 18:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-25@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261209T073000Z
 DTEND:20261209T093000Z
-SUMMARY:🏑 Platzierung 13–16: 3. Gr. D – 4. Gr. C
+SUMMARY:🏑 Platzierung 13–16: 3. Gruppe D – 4. Gruppe C
 LOCATION:Kauppi Sports Center\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 09:30 (CH 08:30)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 09:30 (CH 08:30)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-26@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261209T080000Z
 DTEND:20261209T100000Z
-SUMMARY:🏑 Playoff PO3: 4. Gr. A – 1. Gr. D
+SUMMARY:🏑 Playoff: 4. Gruppe A – 1. Gruppe D
 LOCATION:Hakametsä-Eishalle\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 10:00 (CH 09:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 10:00 (CH 09:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-27@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261209T103000Z
 DTEND:20261209T123000Z
-SUMMARY:🏑 Platzierung 13–16: 3. Gr. C – 4. Gr. D
+SUMMARY:🏑 Platzierung 13–16: 3. Gruppe C – 4. Gruppe D
 LOCATION:Kauppi Sports Center\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 12:30 (CH 11:30)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 12:30 (CH 11:30)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-28@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261209T110000Z
 DTEND:20261209T130000Z
-SUMMARY:🏑 Playoff PO1: 3. Gr. A – 2. Gr. D
+SUMMARY:🏑 Playoff: 3. Gruppe A – 2. Gruppe D
 LOCATION:Hakametsä-Eishalle\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 13:00 (CH 12:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 13:00 (CH 12:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-29@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261209T140000Z
 DTEND:20261209T160000Z
-SUMMARY:🏑 Playoff PO2: 3. Gr. B – 2. Gr. C
+SUMMARY:🏑 Playoff: 3. Gruppe B – Estland
 LOCATION:Hakametsä-Eishalle\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 16:00 (CH 15:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 16:00 (CH 15:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-30@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261209T170000Z
 DTEND:20261209T190000Z
-SUMMARY:🏑 Playoff PO4: 4. Gr. B – 1. Gr. C
+SUMMARY:🏑 Playoff: 4. Gruppe B – Slowenien
 LOCATION:Hakametsä-Eishalle\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 19:00 (CH 18:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 19:00 (CH 18:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-31@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261210T070000Z
 DTEND:20261210T090000Z
-SUMMARY:🏑 Platzierung 9–12: Verlierer PO1 – Verlierer PO4
+SUMMARY:🏑 Platzierung 9–12: Verlierer 3. Gruppe A/2. Gruppe D – Ver
+ lierer 4. Gruppe B/1. Gruppe C
 LOCATION:Hakametsä-Eishalle\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 09:00 (CH 08:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 09:00 (CH 08:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-32@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261210T100000Z
 DTEND:20261210T120000Z
-SUMMARY:🏑 Platzierung 9–12: Verlierer PO2 – Verlierer PO3
+SUMMARY:🏑 Platzierung 9–12: Verlierer 3. Gruppe B/2. Gruppe C – Ver
+ lierer 4. Gruppe A/1. Gruppe D
 LOCATION:Hakametsä-Eishalle\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 12:00 (CH 11:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 12:00 (CH 11:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-33@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261210T130000Z
 DTEND:20261210T150000Z
-SUMMARY:🏑 Spiel um Platz 15: Verlierer 13–16 #1 – Verlierer 13–16
-  #2
+SUMMARY:🏑 Spiel um Platz 15: Verlierer 1. Spiel um Platz 13 – 16 – 
+ Verlierer 2. Spiel um Platz 13 – 16
 LOCATION:Hakametsä-Eishalle\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 15:00 (CH 14:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 15:00 (CH 14:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-34@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261210T143000Z
 DTEND:20261210T163000Z
-SUMMARY:🏑 Viertelfinal QF3: ? – ?
+SUMMARY:🏑 Viertelfinal: 2. Gruppe A – Sieger 3. Gruppe B/2. Gruppe C
 LOCATION:Nokia Arena\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 16:30 (CH 15:30)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 16:30 (CH 15:30)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-35@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261210T160000Z
 DTEND:20261210T180000Z
-SUMMARY:🏑 Spiel um Platz 13: Sieger 13–16 #1 – Sieger 13–16 #2
+SUMMARY:🏑 Spiel um Platz 13: Sieger 1. Spiel um Platz 13 – 16 – Sie
+ ger 2. Spiel um Platz 13 – 16
 LOCATION:Hakametsä-Eishalle\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 18:00 (CH 17:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 18:00 (CH 17:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-36@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261210T173000Z
 DTEND:20261210T193000Z
-SUMMARY:🏑 Viertelfinal QF1: ? – ?
+SUMMARY:🏑 Viertelfinal: 1. Gruppe A – Sieger 4. Gruppe B/1. Gruppe C
 LOCATION:Nokia Arena\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 19:30 (CH 18:30)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 19:30 (CH 18:30)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-37@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261211T080000Z
 DTEND:20261211T100000Z
-SUMMARY:🏑 Spiel um Platz 11: Verlierer 9–12 #1 – Verlierer 9–12 #
- 2
+SUMMARY:🏑 Spiel um Platz 11: Verlierer 1. Spiel um Platz 9 – 12 – V
+ erlierer 2. Spiel um Platz 9 – 12
 LOCATION:Hakametsä-Eishalle\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 10:00 (CH 09:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 10:00 (CH 09:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-38@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261211T110000Z
 DTEND:20261211T130000Z
-SUMMARY:🏑 Spiel um Platz 9: Sieger 9–12 #1 – Sieger 9–12 #2
+SUMMARY:🏑 Spiel um Platz 9: Sieger 1. Spiel um Platz 9 – 12 – Siege
+ r 2. Spiel um Platz 9 – 12
 LOCATION:Hakametsä-Eishalle\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 13:00 (CH 12:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 13:00 (CH 12:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-39@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261211T140000Z
 DTEND:20261211T160000Z
-SUMMARY:🏑 Viertelfinal QF4: ? – ?
+SUMMARY:🏑 Viertelfinal: 2. Gruppe B – Sieger 3. Gruppe A/2. Gruppe D
 LOCATION:Nokia Arena\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 16:00 (CH 15:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 16:00 (CH 15:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-40@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261211T170000Z
 DTEND:20261211T190000Z
-SUMMARY:🏑 Viertelfinal QF2: ? – ?
+SUMMARY:🏑 Viertelfinal: 1. Gruppe B – Sieger 4. Gruppe A/1. Gruppe D
 LOCATION:Nokia Arena\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 19:00 (CH 18:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 19:00 (CH 18:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-41@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261212T080000Z
 DTEND:20261212T100000Z
-SUMMARY:🏑 Platzierung 5–8: Verlierer QF1 – Verlierer QF4
+SUMMARY:🏑 Platzierung 5–8: Verlierer 2. Viertelfinale – Verlierer 3
+ . Viertelfinale
 LOCATION:Hakametsä-Eishalle\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 10:00 (CH 09:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 10:00 (CH 09:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-42@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261212T110000Z
 DTEND:20261212T130000Z
-SUMMARY:🏑 Platzierung 5–8: Verlierer QF2 – Verlierer QF3
+SUMMARY:🏑 Platzierung 5–8: Verlierer 4. Viertelfinale – Verlierer 1
+ . Viertelfinale
 LOCATION:Hakametsä-Eishalle\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 13:00 (CH 12:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 13:00 (CH 12:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-43@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261212T144500Z
 DTEND:20261212T164500Z
-SUMMARY:🏑 Halbfinal SF1: ? – ?
+SUMMARY:🏑 Halbfinal: Sieger 4. Viertelfinale – Sieger 1. Viertelfinal
+ e
 LOCATION:Nokia Arena\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 16:45 (CH 15:45)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 16:45 (CH 15:45)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Halbfinal SF1: ? – ?
+DESCRIPTION:Halbfinal: Sieger 4. Viertelfinale – Sieger 1. Viertelfinale
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-44@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261212T174500Z
 DTEND:20261212T194500Z
-SUMMARY:🏑 Halbfinal SF2: ? – ?
+SUMMARY:🏑 Halbfinal: Sieger 2. Viertelfinale – Sieger 3. Viertelfinal
+ e
 LOCATION:Nokia Arena\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 19:45 (CH 18:45)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 19:45 (CH 18:45)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Halbfinal SF2: ? – ?
+DESCRIPTION:Halbfinal: Sieger 2. Viertelfinale – Sieger 3. Viertelfinale
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-45@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261213T070000Z
 DTEND:20261213T090000Z
-SUMMARY:🏑 Spiel um Platz 5: Sieger 5–8 #1 – Sieger 5–8 #2
+SUMMARY:🏑 Spiel um Platz 5: Sieger 1. Spiel um Platz 5 – 8 – Sieger
+  2. Spiel um Platz 5 – 8
 LOCATION:Hakametsä-Eishalle\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 09:00 (CH 08:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 09:00 (CH 08:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-46@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261213T100000Z
 DTEND:20261213T120000Z
-SUMMARY:🏑 Spiel um Platz 7: Verlierer 5–8 #1 – Verlierer 5–8 #2
+SUMMARY:🏑 Spiel um Platz 7: Verlierer 1. Spiel um Platz 5 – 8 – Ver
+ lierer 2. Spiel um Platz 5 – 8
 LOCATION:Hakametsä-Eishalle\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 12:00 (CH 11:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 12:00 (CH 11:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-47@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261213T120000Z
 DTEND:20261213T140000Z
-SUMMARY:🏑 Bronze-Spiel 🥉: Verlierer SF1 – Verlierer SF2
+SUMMARY:🏑 Bronze-Spiel 🥉: Verlierer 1. Halbfinale – Verlierer 2. H
+ albfinale
 LOCATION:Nokia Arena\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 14:00 (CH 13:00)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 14:00 (CH 13:00)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Bronze-Spiel 🥉: Verlierer SF1 – Verlierer SF2
+DESCRIPTION:Bronze-Spiel 🥉: Verlierer 1. Halbfinale – Verlierer 2. Ha
+ lbfinale
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wfc2026-48@wm2026-kalender
-DTSTAMP:20261207T145127Z
-LAST-MODIFIED:20261207T145127Z
-SEQUENCE:9531
+DTSTAMP:20261207T151022Z
+LAST-MODIFIED:20261207T151022Z
+SEQUENCE:9550
 DTSTART:20261213T151500Z
 DTEND:20261213T171500Z
-SUMMARY:🏑 Final 🥇: Sieger SF1 – Sieger SF2
+SUMMARY:🏑 Final 🥇: Sieger 1. Halbfinale – Sieger 2. Halbfinale
 LOCATION:Nokia Arena\, Tampere (FIN)
-DESCRIPTION:Lokalzeit Tampere 17:15 (CH 16:15)\nAutomatisch aktualisiert. 
- Änderungen vorbehalten.
+DESCRIPTION:Lokalzeit Tampere 17:15 (CH 16:15)\nDatenquelle: Wikipedia. Ä
+ nderungen vorbehalten.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Final 🥇: Sieger SF1 – Sieger SF2
+DESCRIPTION:Final 🥇: Sieger 1. Halbfinale – Sieger 2. Halbfinale
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
