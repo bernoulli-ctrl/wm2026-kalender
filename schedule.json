@@ -1,0 +1,485 @@
+{
+ "tz_offset_hours": 2,
+ "matches": [
+  {
+   "id": 1,
+   "day": 5,
+   "time": "11:00",
+   "venue": "Kauppi Sports Center",
+   "code": "G",
+   "group": "C",
+   "home": "Estland",
+   "away": "Singapur"
+  },
+  {
+   "id": 2,
+   "day": 5,
+   "time": "12:00",
+   "venue": "Hakametsä-Eishalle",
+   "code": "G",
+   "group": "C",
+   "home": "Thailand",
+   "away": "Slowenien"
+  },
+  {
+   "id": 3,
+   "day": 5,
+   "time": "14:00",
+   "venue": "Kauppi Sports Center",
+   "code": "G",
+   "group": "D",
+   "home": "Dänemark",
+   "away": "Japan"
+  },
+  {
+   "id": 4,
+   "day": 5,
+   "time": "15:00",
+   "venue": "Hakametsä-Eishalle",
+   "code": "G",
+   "group": "B",
+   "home": "Slowakei",
+   "away": "Schweden"
+  },
+  {
+   "id": 5,
+   "day": 5,
+   "time": "17:00",
+   "venue": "Kauppi Sports Center",
+   "code": "G",
+   "group": "A",
+   "home": "Norwegen",
+   "away": "Lettland"
+  },
+  {
+   "id": 6,
+   "day": 5,
+   "time": "19:00",
+   "venue": "Hakametsä-Eishalle",
+   "code": "G",
+   "group": "A",
+   "home": "Finnland",
+   "away": "Schweiz"
+  },
+  {
+   "id": 7,
+   "day": 6,
+   "time": "11:00",
+   "venue": "Hakametsä-Eishalle",
+   "code": "G",
+   "group": "B",
+   "home": "Deutschland",
+   "away": "Tschechien"
+  },
+  {
+   "id": 8,
+   "day": 6,
+   "time": "12:00",
+   "venue": "Kauppi Sports Center",
+   "code": "G",
+   "group": "C",
+   "home": "Thailand",
+   "away": "Estland"
+  },
+  {
+   "id": 9,
+   "day": 6,
+   "time": "14:00",
+   "venue": "Hakametsä-Eishalle",
+   "code": "G",
+   "group": "A",
+   "home": "Finnland",
+   "away": "Norwegen"
+  },
+  {
+   "id": 10,
+   "day": 6,
+   "time": "15:00",
+   "venue": "Kauppi Sports Center",
+   "code": "G",
+   "group": "A",
+   "home": "Schweiz",
+   "away": "Lettland"
+  },
+  {
+   "id": 11,
+   "day": 6,
+   "time": "17:00",
+   "venue": "Hakametsä-Eishalle",
+   "code": "G",
+   "group": "D",
+   "home": "Philippinen",
+   "away": "Kanada"
+  },
+  {
+   "id": 12,
+   "day": 6,
+   "time": "18:00",
+   "venue": "Kauppi Sports Center",
+   "code": "G",
+   "group": "C",
+   "home": "Slowenien",
+   "away": "Singapur"
+  },
+  {
+   "id": 13,
+   "day": 7,
+   "time": "09:00",
+   "venue": "Kauppi Sports Center",
+   "code": "G",
+   "group": "D",
+   "home": "Dänemark",
+   "away": "Philippinen"
+  },
+  {
+   "id": 14,
+   "day": 7,
+   "time": "10:00",
+   "venue": "Hakametsä-Eishalle",
+   "code": "G",
+   "group": "C",
+   "home": "Slowenien",
+   "away": "Estland"
+  },
+  {
+   "id": 15,
+   "day": 7,
+   "time": "12:00",
+   "venue": "Kauppi Sports Center",
+   "code": "G",
+   "group": "D",
+   "home": "Japan",
+   "away": "Kanada"
+  },
+  {
+   "id": 16,
+   "day": 7,
+   "time": "13:00",
+   "venue": "Hakametsä-Eishalle",
+   "code": "G",
+   "group": "B",
+   "home": "Slowakei",
+   "away": "Deutschland"
+  },
+  {
+   "id": 17,
+   "day": 7,
+   "time": "17:00",
+   "venue": "Hakametsä-Eishalle",
+   "code": "G",
+   "group": "A",
+   "home": "Schweiz",
+   "away": "Norwegen"
+  },
+  {
+   "id": 18,
+   "day": 7,
+   "time": "20:00",
+   "venue": "Hakametsä-Eishalle",
+   "code": "G",
+   "group": "B",
+   "home": "Schweden",
+   "away": "Tschechien"
+  },
+  {
+   "id": 19,
+   "day": 8,
+   "time": "09:30",
+   "venue": "Kauppi Sports Center",
+   "code": "G",
+   "group": "D",
+   "home": "Kanada",
+   "away": "Dänemark"
+  },
+  {
+   "id": 20,
+   "day": 8,
+   "time": "10:00",
+   "venue": "Hakametsä-Eishalle",
+   "code": "G",
+   "group": "D",
+   "home": "Japan",
+   "away": "Philippinen"
+  },
+  {
+   "id": 21,
+   "day": 8,
+   "time": "12:30",
+   "venue": "Kauppi Sports Center",
+   "code": "G",
+   "group": "C",
+   "home": "Singapur",
+   "away": "Thailand"
+  },
+  {
+   "id": 22,
+   "day": 8,
+   "time": "16:00",
+   "venue": "Hakametsä-Eishalle",
+   "code": "G",
+   "group": "B",
+   "home": "Tschechien",
+   "away": "Slowakei"
+  },
+  {
+   "id": 23,
+   "day": 8,
+   "time": "18:00",
+   "venue": "Kauppi Sports Center",
+   "code": "G",
+   "group": "B",
+   "home": "Schweden",
+   "away": "Deutschland"
+  },
+  {
+   "id": 24,
+   "day": 8,
+   "time": "19:00",
+   "venue": "Hakametsä-Eishalle",
+   "code": "G",
+   "group": "A",
+   "home": "Lettland",
+   "away": "Finnland"
+  },
+  {
+   "id": 25,
+   "day": 9,
+   "time": "09:30",
+   "venue": "Kauppi Sports Center",
+   "code": "P13A",
+   "home": "D3",
+   "away": "C4",
+   "label": "Platzierung 13–16"
+  },
+  {
+   "id": 26,
+   "day": 9,
+   "time": "10:00",
+   "venue": "Hakametsä-Eishalle",
+   "code": "PO3",
+   "home": "A4",
+   "away": "D1",
+   "label": "Playoff PO3"
+  },
+  {
+   "id": 27,
+   "day": 9,
+   "time": "12:30",
+   "venue": "Kauppi Sports Center",
+   "code": "P13B",
+   "home": "C3",
+   "away": "D4",
+   "label": "Platzierung 13–16"
+  },
+  {
+   "id": 28,
+   "day": 9,
+   "time": "13:00",
+   "venue": "Hakametsä-Eishalle",
+   "code": "PO1",
+   "home": "A3",
+   "away": "D2",
+   "label": "Playoff PO1"
+  },
+  {
+   "id": 29,
+   "day": 9,
+   "time": "16:00",
+   "venue": "Hakametsä-Eishalle",
+   "code": "PO2",
+   "home": "B3",
+   "away": "C2",
+   "label": "Playoff PO2"
+  },
+  {
+   "id": 30,
+   "day": 9,
+   "time": "19:00",
+   "venue": "Hakametsä-Eishalle",
+   "code": "PO4",
+   "home": "B4",
+   "away": "C1",
+   "label": "Playoff PO4"
+  },
+  {
+   "id": 31,
+   "day": 10,
+   "time": "09:00",
+   "venue": "Hakametsä-Eishalle",
+   "code": "P9B",
+   "home": "L:PO1",
+   "away": "L:PO4",
+   "label": "Platzierung 9–12"
+  },
+  {
+   "id": 32,
+   "day": 10,
+   "time": "12:00",
+   "venue": "Hakametsä-Eishalle",
+   "code": "P9A",
+   "home": "L:PO2",
+   "away": "L:PO3",
+   "label": "Platzierung 9–12"
+  },
+  {
+   "id": 33,
+   "day": 10,
+   "time": "15:00",
+   "venue": "Hakametsä-Eishalle",
+   "code": "P15",
+   "home": "L:P13A",
+   "away": "L:P13B",
+   "label": "Spiel um Platz 15"
+  },
+  {
+   "id": 34,
+   "day": 10,
+   "time": "16:30",
+   "venue": "Nokia Arena",
+   "code": "QF3",
+   "home": null,
+   "away": null,
+   "label": "Viertelfinal QF3"
+  },
+  {
+   "id": 35,
+   "day": 10,
+   "time": "18:00",
+   "venue": "Hakametsä-Eishalle",
+   "code": "P13",
+   "home": "W:P13A",
+   "away": "W:P13B",
+   "label": "Spiel um Platz 13"
+  },
+  {
+   "id": 36,
+   "day": 10,
+   "time": "19:30",
+   "venue": "Nokia Arena",
+   "code": "QF1",
+   "home": null,
+   "away": null,
+   "label": "Viertelfinal QF1"
+  },
+  {
+   "id": 37,
+   "day": 11,
+   "time": "10:00",
+   "venue": "Hakametsä-Eishalle",
+   "code": "P11",
+   "home": "L:P9A",
+   "away": "L:P9B",
+   "label": "Spiel um Platz 11"
+  },
+  {
+   "id": 38,
+   "day": 11,
+   "time": "13:00",
+   "venue": "Hakametsä-Eishalle",
+   "code": "P9",
+   "home": "W:P9A",
+   "away": "W:P9B",
+   "label": "Spiel um Platz 9"
+  },
+  {
+   "id": 39,
+   "day": 11,
+   "time": "16:00",
+   "venue": "Nokia Arena",
+   "code": "QF4",
+   "home": null,
+   "away": null,
+   "label": "Viertelfinal QF4"
+  },
+  {
+   "id": 40,
+   "day": 11,
+   "time": "19:00",
+   "venue": "Nokia Arena",
+   "code": "QF2",
+   "home": null,
+   "away": null,
+   "label": "Viertelfinal QF2"
+  },
+  {
+   "id": 41,
+   "day": 12,
+   "time": "10:00",
+   "venue": "Hakametsä-Eishalle",
+   "code": "P5A",
+   "home": "L:QF1",
+   "away": "L:QF4",
+   "label": "Platzierung 5–8"
+  },
+  {
+   "id": 42,
+   "day": 12,
+   "time": "13:00",
+   "venue": "Hakametsä-Eishalle",
+   "code": "P5B",
+   "home": "L:QF2",
+   "away": "L:QF3",
+   "label": "Platzierung 5–8"
+  },
+  {
+   "id": 43,
+   "day": 12,
+   "time": "16:45",
+   "venue": "Nokia Arena",
+   "code": "SF1",
+   "home": null,
+   "away": null,
+   "label": "Halbfinal SF1"
+  },
+  {
+   "id": 44,
+   "day": 12,
+   "time": "19:45",
+   "venue": "Nokia Arena",
+   "code": "SF2",
+   "home": null,
+   "away": null,
+   "label": "Halbfinal SF2"
+  },
+  {
+   "id": 45,
+   "day": 13,
+   "time": "09:00",
+   "venue": "Hakametsä-Eishalle",
+   "code": "P5",
+   "home": "W:P5A",
+   "away": "W:P5B",
+   "label": "Spiel um Platz 5"
+  },
+  {
+   "id": 46,
+   "day": 13,
+   "time": "12:00",
+   "venue": "Hakametsä-Eishalle",
+   "code": "P7",
+   "home": "L:P5A",
+   "away": "L:P5B",
+   "label": "Spiel um Platz 7"
+  },
+  {
+   "id": 47,
+   "day": 13,
+   "time": "14:00",
+   "venue": "Nokia Arena",
+   "code": "BRONZE",
+   "home": "L:SF1",
+   "away": "L:SF2",
+   "label": "Bronze-Spiel 🥉"
+  },
+  {
+   "id": 48,
+   "day": 13,
+   "time": "17:15",
+   "venue": "Nokia Arena",
+   "code": "FINAL",
+   "home": "W:SF1",
+   "away": "W:SF2",
+   "label": "Final 🥇"
+  }
+ ]
+}
