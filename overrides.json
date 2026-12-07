@@ -1,0 +1,4 @@
+{
+  "_hilfe": "Manuelle Korrekturen, falls die Automatik etwas nicht erkennt. Schlüssel = Spiel-ID aus schedule.json. Beispiele siehe README.",
+  "matches": {}
+}
