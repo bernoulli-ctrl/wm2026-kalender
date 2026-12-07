@@ -30,6 +30,47 @@ jobs:
         run: python update.py
       - name: Änderungen committen
         run: |
+          if [ -z "$(git status --porcelain -- docs/)" ]; then
+            echo "Nichts zu tun."
+            exit 0
+          fi
+          git config user.name "wm2026-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/
+          git commit -m "Kalender aktualisiert"
+          git push
+name: Kalender aktualisieren
+
+on:
+  schedule:
+    # alle 30 Minuten vom 4. bis 14. Dezember (Zeiten in UTC)
+    - cron: "*/30 * 4-14 12 *"
+  push:
+    paths:
+      - overrides.json
+      - schedule.json
+      - update.py
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kalender
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kalender erzeugen
+        run: python update.py
+      - name: Änderungen committen
+        run: |
           if git diff --quiet -- docs/; then
             echo "Nichts zu tun."
             exit 0
